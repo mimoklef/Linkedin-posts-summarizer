@@ -35,6 +35,20 @@ Le script utilise l’API Groq (gratuite).
 
 ---
 
+## 🚀 Installation
+
+Pour installer ce script via GreasyFork :
+
+1. Rendez-vous sur la page GreasyFork :  
+   👉 [Installer le script](https://greasyfork.org/fr/scripts/566658-linkedin-summary-in-1-click-with-groq-a-i)
+
+2. Tampermonkey vous proposera d’installer le script.  
+   Une fois installé, le bouton “Résumer” apparaîtra sous les posts LinkedIn.
+
+Les mises à jour se feront automatiquement via GreasyFork.
+
+---
+
 ## 🧩 Comment ça marche
 
 1. Clique sur **"Résumer"** sous un post  

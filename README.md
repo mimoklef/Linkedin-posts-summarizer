@@ -33,6 +33,16 @@ With one click, the post is replaced by a clean, easy-to-read summary.
 
 ---
 
+## 🚀 Installation
+To install this script via GreasyFork:
+1. Go to the GreasyFork page:  
+   👉 [Install the script](https://greasyfork.org/fr/scripts/566658-linkedin-summary-in-1-click-with-groq-a-i)
+2. Tampermonkey will prompt you to install the script.  
+   Once installed, the “Summarize” button will appear under LinkedIn posts.
+Updates will be done automatically via GreasyFork.
+
+---
+
 ## 🧩 How it works
 
 1. Click on **"Summarize"** under a post  
